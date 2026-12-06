@@ -1,0 +1,3 @@
+{"expo":{"name":"CLIP EDITS","slug":"clip-edits","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"dark","backgroundColor":"#000000",
+"android":{"package":"com.clipedits.app","adaptiveIcon":{"backgroundColor":"#000000"}},
+"plugins":["expo-video",["expo-media-library",{"savePhotosPermission":"Salvar clips na galeria."}],["expo-image-picker",{"photosPermission":"Selecionar vídeos da galeria."}]]}}
